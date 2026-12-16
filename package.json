@@ -40,8 +40,8 @@
 		"prettier": "^2.8.7"
 	},
 	"allowScripts": {
-		"fsevents@2.3.2": true,
 		"argon2@0.45.3": true,
-		"protobufjs@7.6.6": true
+		"protobufjs@7.6.6": true,
+		"fsevents@2.3.3": true
 	}
 }
