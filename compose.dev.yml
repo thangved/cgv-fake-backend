@@ -1,6 +1,6 @@
 services:
     mariadb:
-        image: mariadb:10
+        image: mariadb:13
         environment:
             - MYSQL_ALLOW_EMPTY_PASSWORD=true
             - MYSQL_DATABASE=cinema
