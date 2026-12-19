@@ -1,0 +1,4 @@
+allowBuilds:
+    '@firebase/util': true
+    argon2: true
+    protobufjs: true
