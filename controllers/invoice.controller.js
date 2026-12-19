@@ -25,7 +25,7 @@ class InvoiceController {
 					new ApiError({
 						statusCode: 400,
 						message: 'Vui lòng chọn ít nhất 1 ghế',
-					})
+					}),
 				);
 			}
 
@@ -39,7 +39,7 @@ class InvoiceController {
 					date: new Date(),
 					code: Date.now(),
 				},
-				{ transaction: t }
+				{ transaction: t },
 			);
 
 			for (const detail of details) {
@@ -65,7 +65,7 @@ class InvoiceController {
 						new ApiError({
 							statusCode: 400,
 							message: 'Đã xảy ra lỗi, vui lòng chọn lại',
-						})
+						}),
 					);
 				}
 
@@ -77,7 +77,7 @@ class InvoiceController {
 						price,
 						invoiceId: newInvoice.dataValues.id,
 					},
-					{ transaction: t }
+					{ transaction: t },
 				);
 			}
 
@@ -108,7 +108,7 @@ class InvoiceController {
 				new ApiError({
 					statusCode: 403,
 					message: 'Không đủ thẩm quyền',
-				})
+				}),
 			);
 		}
 
@@ -154,7 +154,7 @@ class InvoiceController {
 					show: invoice.tickets[0].show,
 					total: invoice.dataValues.tickets.reduce(
 						(prev, current) => prev + current.price,
-						0
+						0,
 					),
 				});
 			}
@@ -243,7 +243,7 @@ class InvoiceController {
 				show: invoice.dataValues.tickets[0].show,
 				total: invoice.dataValues.tickets.reduce(
 					(prev, current) => prev + current.price,
-					0
+					0,
 				),
 			});
 		} catch (error) {

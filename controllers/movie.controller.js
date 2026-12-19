@@ -25,7 +25,7 @@ class MovieController {
 						movieId: newMovie.dataValues.id,
 						categoryId: category,
 					},
-					{ transaction: t }
+					{ transaction: t },
 				);
 			}
 
@@ -35,7 +35,7 @@ class MovieController {
 						movieId: newMovie.dataValues.id,
 						countryId: country,
 					},
-					{ transaction: t }
+					{ transaction: t },
 				);
 			}
 
@@ -47,7 +47,7 @@ class MovieController {
 				new ApiError({
 					statusCode: 400,
 					message: 'Dữ liệu đã gửi không hợp lệ',
-				})
+				}),
 			);
 		}
 	}
@@ -105,7 +105,7 @@ class MovieController {
 							movieId: req.params.id,
 							categoryId: category,
 						},
-						{ transaction: t }
+						{ transaction: t },
 					);
 				}
 			}
@@ -121,7 +121,7 @@ class MovieController {
 							movieId: req.params.id,
 							countryId: country,
 						},
-						{ transaction: t }
+						{ transaction: t },
 					);
 				}
 			}
@@ -177,7 +177,7 @@ class MovieController {
 					new ApiError({
 						statusCode: 404,
 						message: 'Bộ phim này không tồn tại hoặc đã bị xóa',
-					})
+					}),
 				);
 			}
 

@@ -71,7 +71,7 @@ class ShowController {
 						statusCode: 400,
 						message:
 							'Phòng này đã có suất chiếu trong thời gian mà bạn đã chọn',
-					})
+					}),
 				);
 			}
 
@@ -227,7 +227,7 @@ class ShowController {
 					new ApiError({
 						statusCode: 404,
 						message: 'Không tìm thấy suất chiếu',
-					})
+					}),
 				);
 			}
 
@@ -242,7 +242,7 @@ class ShowController {
 						statusCode: 400,
 						message:
 							'Phòng này đã có suất chiếu trong thời gian mà bạn đã chọn',
-					})
+					}),
 				);
 			}
 
@@ -305,7 +305,7 @@ class ShowController {
 					new ApiError({
 						statusCode: 404,
 						message: 'Không tìm thấy suất chiếu',
-					})
+					}),
 				);
 			}
 

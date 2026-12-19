@@ -31,7 +31,7 @@ class AuthController {
 					new ApiError({
 						statusCode: 400,
 						message: 'Token không hợp lệ',
-					})
+					}),
 				);
 			}
 
@@ -60,7 +60,7 @@ class AuthController {
 					new ApiError({
 						statusCode: 400,
 						message: 'Vui lòng cung cấp token',
-					})
+					}),
 				);
 			}
 
@@ -74,7 +74,7 @@ class AuthController {
 						statusCode: 400,
 						message:
 							'Email này đã được liên kết với một tài khoản khác',
-					})
+					}),
 				);
 			}
 
@@ -109,7 +109,7 @@ class AuthController {
 					new ApiError({
 						statusCode: 401,
 						message: 'Email hoặc mật khẩu không chính xác',
-					})
+					}),
 				);
 			}
 
@@ -118,7 +118,7 @@ class AuthController {
 					new ApiError({
 						statusCode: 401,
 						message: 'Email hoặc mật khẩu không chính xác',
-					})
+					}),
 				);
 			}
 

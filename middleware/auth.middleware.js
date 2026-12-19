@@ -12,7 +12,10 @@ async function authMiddleware(req, res, next) {
 
 		if (!accessToken) {
 			return next(
-				new ApiError({ statusCode: 401, message: 'Token không hợp lệ' })
+				new ApiError({
+					statusCode: 401,
+					message: 'Token không hợp lệ',
+				}),
 			);
 		}
 
@@ -20,7 +23,10 @@ async function authMiddleware(req, res, next) {
 
 		if (!userDecode) {
 			return next(
-				new ApiError({ statusCode: 401, message: 'Token không hợp lệ' })
+				new ApiError({
+					statusCode: 401,
+					message: 'Token không hợp lệ',
+				}),
 			);
 		}
 
@@ -38,7 +44,7 @@ async function authMiddleware(req, res, next) {
 				new ApiError({
 					statusCode: 401,
 					message: 'Token không hợp lệ',
-				})
+				}),
 			);
 		}
 

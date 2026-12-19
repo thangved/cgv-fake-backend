@@ -9,7 +9,7 @@ const adminMiddleware = async (req, res, next) => {
 
 		if (!isAdmin) {
 			return next(
-				new ApiError({ statusCode: 403, message: 'Không đủ quyền' })
+				new ApiError({ statusCode: 403, message: 'Không đủ quyền' }),
 			);
 		}
 

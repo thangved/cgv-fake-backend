@@ -57,7 +57,7 @@ class AccountController {
 					new ApiError({
 						statusCode: 404,
 						message: 'Không tìm thấy tài khoản',
-					})
+					}),
 				);
 			}
 
@@ -101,7 +101,7 @@ class AccountController {
 					new ApiError({
 						statusCode: 403,
 						message: 'Không thể xóa tài khoản quản trị',
-					})
+					}),
 				);
 			}
 

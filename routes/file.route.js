@@ -13,7 +13,7 @@ router
 	.route('/')
 	.post(
 		multer({ storage }).single('file'),
-		fileController.upload.bind(fileController)
+		fileController.upload.bind(fileController),
 	);
 
 module.exports = router;

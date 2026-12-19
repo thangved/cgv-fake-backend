@@ -9,7 +9,7 @@ router.use(
 	'/accounts',
 	authMiddleware,
 	adminMiddleware,
-	require('./account.route')
+	require('./account.route'),
 );
 
 router.use('/genders', require('./gender.route'));

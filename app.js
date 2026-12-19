@@ -19,7 +19,7 @@ app.use(
 		parseUndefined: true,
 		parseBoolean: true,
 		parseNumber: true,
-	})
+	}),
 );
 
 app.use('/api', indexRouter);

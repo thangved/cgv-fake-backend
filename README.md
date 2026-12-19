@@ -2,20 +2,20 @@
 
 ## Môi trường
 
--   [Nodejs](https://nodejs.org/en)
+- [Nodejs](https://nodejs.org/en)
 
 ## Thiết lập biến môi trường
 
 Copy file `.env.example` thành file `.env` và chỉnh sửa các giá trị trong đó cho phù hợp:
 
--   `PORT`: Cổng mà server sẽ sử dụng
--   `DB_HOST`: Host của database
--   `DB_PORT`: Cổng của database
--   `DB_USERNAME`: Tên người dùng của database
--   `DB_PASSWORD`: Mật khẩu database
--   `DB_DATABASENAME`: Tên cơ sở dữ liệu
--   `DB_DIALECT`: Loại cơ sở dữ liệu (mariadb hoặc mysql)
--   `JWT_SECRET`: Khóa mật dùng để mã hóa và giải mã thông tin người dùng
+- `PORT`: Cổng mà server sẽ sử dụng
+- `DB_HOST`: Host của database
+- `DB_PORT`: Cổng của database
+- `DB_USERNAME`: Tên người dùng của database
+- `DB_PASSWORD`: Mật khẩu database
+- `DB_DATABASENAME`: Tên cơ sở dữ liệu
+- `DB_DIALECT`: Loại cơ sở dữ liệu (mariadb hoặc mysql)
+- `JWT_SECRET`: Khóa mật dùng để mã hóa và giải mã thông tin người dùng
 
 ## Firebase Auth
 
